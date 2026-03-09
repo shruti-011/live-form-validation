@@ -1,0 +1,102 @@
+/* style.css */
+
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body background and center card */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+/* Card styling */
+.card {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Profile image */
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #6c63ff;
+  object-fit: cover;
+}
+
+/* Name */
+.card h1 {
+  font-size: 1.6rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+/* Short bio */
+.card p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Skills section */
+.card h2 {
+  font-size: 1.2rem;
+  color: #6c63ff;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.card ul li {
+  background-color: #f0f0ff;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Links styling */
+.card a {
+  display: inline-block;
+  margin: 5px 10px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #6c63ff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.card a:hover {
+  background-color: #4e46c1;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+}

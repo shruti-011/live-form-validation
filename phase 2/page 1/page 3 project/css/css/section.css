@@ -1,0 +1,39 @@
+.navbar {
+    color:white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 25px;
+  background:linear-gradient(90deg, #1e3c72,#2a5298,);
+}
+.navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(120deg,#f6f9fc,#e9eff5);
+}
+.hero__actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .hero { flex-direction: row; justify-content: space-between; }
+  .hero__content { flex: 1; }
+  .hero__image { flex: 1; }
+}
+
+.footer {
+  padding: 1.5rem;
+  background-color:rgb(23, 23, 80);
+  color: white;
+  text-align: center;
+}
+.footer__links { list-style: none; display: flex; gap: 1rem; justify-content: center;color:white; }

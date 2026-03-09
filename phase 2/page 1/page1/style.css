@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #8ed1bd);
+    text-align: center;
+    margin: 0;
+    padding-top: 100px;
+}
+h1{
+    margin-bottom: 20px;
+    color:#ffffff;
+}
+input{
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+    margin:10px;
+    font-size: 16px;
+
+}
+button{
+    padding:10px 18px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #e56700;
+    color:white;
+    transition:0.3s;
+
+}
+button:hover{
+    background: #e56700;
+    transform:scale(1.05);
+}
+#submit{
+    background:#6a5ac0;
+}
+#submit:hover{
+    background:#4134af;
+}

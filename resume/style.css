@@ -1,0 +1,65 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+section{
+    padding:10px;
+    max-width:400px;
+    margin:auto;
+}
+
+h2{
+    color:#333;
+}
+
+.experience ul{
+    padding-left:10px;
+}
+
+.skill-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.skill-grid div{
+    background:#333;
+    color:white;
+    padding:10px;
+    text-align:center;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+.skill-grid{
+    grid-template-columns:1fr;
+}
+
+header{
+    padding:10px;
+}
+
+section{
+    padding:10px;
+}
+
+}
