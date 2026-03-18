@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>💰 Mini Expense Tracker</h2>
+
+    <form id="transactionForm">
+      <input type="text" id="desc" placeholder="Transaction description" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+      <select id="category">
+        <option value="General">General</option>
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Salary">Salary</option>
+        <option value="Shopping">Shopping</option>
+      </select>
+      <div class="button-group">
+        <button type="button" id="addIncome">Add Income</button>
+        <button type="button" id="addExpense">Add Expense</button>
+      </div>
+    </form>
+
+    <div class="summary">
+      <h4>Balance: <span id="balance">₹0</span></h4>
+      <h4>Income: <span id="incomeTotal">₹0</span></h4>
+      <h4>Expense: <span id="expenseTotal">₹0</span></h4>
+    </div>
+
+    <button id="exportCSV">Export CSV</button>
+
+    <div class="history">
+      <h3>Income History</h3>
+      <ul id="incomeList" class="list"></ul>
+
+      <h3>Expense History</h3>
+      <ul id="expenseList" class="list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
